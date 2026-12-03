@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#dde8ec"/>
+      <stop offset="100%" stop-color="#eef2e6"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="320" fill="url(#bg)"/>
+  <circle cx="540" cy="64" r="96" fill="#2b6777" fill-opacity="0.14"/>
+  <circle cx="96" cy="272" r="110" fill="#2b6777" fill-opacity="0.10"/>
+  <path d="M0 262 Q160 226 320 256 T640 244 L640 320 L0 320 Z" fill="#1f2924" fill-opacity="0.06"/>
+  <circle cx="320" cy="156" r="102" fill="#fffaf1" stroke="#1f2924" stroke-width="3.5"/>
+  
+      <!-- Llave de plomería, gota y rayo eléctrico -->
+      <path d="M268 196 L326 138" stroke="#4a6070" stroke-width="14" stroke-linecap="round"/>
+      <circle cx="338" cy="126" r="20" fill="#fffaf1" stroke="#1f2924" stroke-width="3.5"/>
+      <path d="M332 114 L348 130" stroke="#1f2924" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M286 122 C286 122 268 144 268 156 C268 166 276 174 286 174 C296 174 304 166 304 156 C304 144 286 122 286 122 Z" fill="#4aa3ba" stroke="#1f2924" stroke-width="3"/>
+      <path d="M358 156 L342 184 H360 L348 212 L380 176 H360 Z" fill="#e7bd59" stroke="#1f2924" stroke-width="3" stroke-linejoin="round"/>
+    
+</svg>

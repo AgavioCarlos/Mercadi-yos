@@ -99,6 +99,7 @@ Convenciones generales: PK `BIGSERIAL`, FK `BIGINT`, timestamps `TIMESTAMPTZ`, m
 | nombre | VARCHAR(150) | NOT NULL |
 | horario | JSONB | horario semanal estructurado |
 | direccion | TEXT | NOT NULL |
+| telefono | VARCHAR(15) | |
 | latitud | NUMERIC(9,6) | o `geography(Point,4326)` si se adopta PostGIS |
 | longitud | NUMERIC(9,6) | idem |
 | codigo_postal | VARCHAR(10) | |
@@ -134,7 +135,7 @@ Convenciones generales: PK `BIGSERIAL`, FK `BIGINT`, timestamps `TIMESTAMPTZ`, m
 | id_sucursal | BIGINT | FK → sistem_sucursales, NOT NULL |
 | id_usuario | BIGINT | FK → auth_usuarios (cliente), NOT NULL |
 | id_forma_pago | BIGINT | FK → catalo_formas_pago |
-| estatus_pedido | CHAR(1) | C: Confirmado, P: Preparando, T: Tránsito, E: Entregado, X: Cancelado |
+| estatus_pedido | CHAR(1) | S: Solicitado, C: Confirmado, P: Preparando, T: Tránsito, E: Entregado, X: Cancelado |
 | subtotal | NUMERIC(10,2) | NOT NULL |
 | costo_envio | NUMERIC(10,2) | DEFAULT 0 |
 | descuento | NUMERIC(10,2) | DEFAULT 0 |
@@ -455,7 +456,7 @@ Convenciones generales: PK `BIGSERIAL`, FK `BIGINT`, timestamps `TIMESTAMPTZ`, m
 | Campo | Tipo | Notas |
 |---|---|---|
 | id_resena | BIGSERIAL | PK |
-| id_pedido | BIGINT | FK → pedido_pedidos, UNIQUE NOT NULL |
+| id_pedido | BIGINT | FK → pedido_pedidos, UNIQUE |
 | id_negocio | BIGINT | FK → sistem_negocios, NOT NULL |
 | id_usuario | BIGINT | FK → auth_usuarios, NOT NULL |
 | calificacion | SMALLINT | NOT NULL CHECK (calificacion BETWEEN 1 AND 5) |

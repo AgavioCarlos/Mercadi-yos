@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f6ecd9"/>
+      <stop offset="100%" stop-color="#dce8d6"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="320" fill="url(#bg)"/>
+  <circle cx="540" cy="64" r="96" fill="#3f7f4c" fill-opacity="0.14"/>
+  <circle cx="96" cy="272" r="110" fill="#3f7f4c" fill-opacity="0.10"/>
+  <path d="M0 262 Q160 226 320 256 T640 244 L640 320 L0 320 Z" fill="#1f2924" fill-opacity="0.06"/>
+  <circle cx="320" cy="156" r="102" fill="#fffaf1" stroke="#1f2924" stroke-width="3.5"/>
+  
+      <!-- Toldo de tienda y canasta de frutas -->
+      <path d="M242 112 H398 L410 138 H230 Z" fill="#e86e55" stroke="#1f2924" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M256 112 V138 M288 112 V138 M320 112 V138 M352 112 V138 M384 112 V138" stroke="#fffaf1" stroke-width="3"/>
+      <path d="M254 166 H386 L372 218 H268 Z" fill="#e7bd59" stroke="#1f2924" stroke-width="3.5" stroke-linejoin="round"/>
+      <circle cx="292" cy="156" r="16" fill="#e86e55" stroke="#1f2924" stroke-width="3"/>
+      <circle cx="326" cy="152" r="18" fill="#5aa469" stroke="#1f2924" stroke-width="3"/>
+      <path d="M346 164 C362 142 380 146 382 166 C366 170 352 168 346 164 Z" fill="#f2c94c" stroke="#1f2924" stroke-width="3"/>
+      <path d="M280 184 H360 M286 200 H354" stroke="#1f2924" stroke-width="3" stroke-linecap="round"/>
+    
+</svg>

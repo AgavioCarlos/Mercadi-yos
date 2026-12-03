@@ -1,0 +1,21 @@
+/*
+ * Punto de entrada de estilos. El orden importa:
+ *   tokens     → variables del sistema de diseño y estilos base
+ *   pages      → estilos existentes de cada pantalla
+ *   guide      → secciones de la guía del pueblo
+ *   components → componentes reutilizables (botones, hojas, toasts…)
+ *   shell      → estructura de app: cabecera, barra inferior, avisos globales
+ *   mobile     → ajustes de pantallas para móvil y táctil
+ */
+@import 'tailwindcss';
+@import './tokens.css';
+@import './pages.css';
+@import './guide.css';
+@import './components.css';
+@import './shell.css';
+@import './mobile.css';
+@import './community.css';
+@import './theme.css';
+
+@source '../views';
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';

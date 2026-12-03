@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f9ecc9"/>
+      <stop offset="100%" stop-color="#f3d7b6"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="320" fill="url(#bg)"/>
+  <circle cx="540" cy="64" r="96" fill="#c98a18" fill-opacity="0.14"/>
+  <circle cx="96" cy="272" r="110" fill="#c98a18" fill-opacity="0.10"/>
+  <path d="M0 262 Q160 226 320 256 T640 244 L640 320 L0 320 Z" fill="#1f2924" fill-opacity="0.06"/>
+  <circle cx="320" cy="156" r="102" fill="#fffaf1" stroke="#1f2924" stroke-width="3.5"/>
+  
+      <!-- Concha tradicional y espigas -->
+      <path d="M254 188 C254 144 386 144 386 188 Z" fill="#e7a94b" stroke="#1f2924" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M276 186 C284 156 302 152 320 150 C338 152 356 156 364 186" stroke="#fffaf1" stroke-width="3.5" fill="none"/>
+      <path d="M298 186 C304 162 312 154 320 150 C328 154 336 162 342 186" stroke="#fffaf1" stroke-width="3.5" fill="none"/>
+      <path d="M250 194 H390" stroke="#1f2924" stroke-width="4" stroke-linecap="round"/>
+      <path d="M290 122 L320 102 L350 122" stroke="#c98a18" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="320" cy="102" r="5" fill="#c98a18"/>
+    
+</svg>

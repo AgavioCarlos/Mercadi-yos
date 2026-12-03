@@ -1,0 +1,72 @@
+# Dependencias (Composer y Node/React)
+
+/vendor/
+/node_modules/
+
+# Variables de entorno 
+
+.env
+
+# Archivos compilados (Vite / Mix / React builds)
+/public/build/
+/public/hot
+/public/js/
+/public/css/
+/public/mix-manifest.json
+/dist/
+/build/
+
+# Almacenamiento, caché y logs de Laravel
+/storage/*.key
+/storage/logs/*
+!/storage/logs/.gitkeep
+/storage/framework/cache/*
+!/storage/framework/cache/.gitkeep
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitkeep
+/storage/framework/views/*
+!/storage/framework/views/.gitkeep
+/bootstrap/cache/*
+!/bootstrap/cache/.gitkeep
+/public/storage
+
+# Bases de datos locales (si usas SQLite)
+/database/*.sqlite
+/database/*.sqlite-journal
+
+# Testing y cobertura de código
+/.phpunit.result.cache
+/coverage/
+/reports/
+
+# Entornos locales (Homestead, Valet, Sail, Fleet)
+Homestead.json
+Homestead.yaml
+.vagrant/
+.fleet/
+
+# Editores de código (IDEs) y Sistema Operativo
+/.idea/
+/.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs de NPM / Yarn / Vite
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.local
+
+# IA
+.agents/
+.claude/
+
+Propuesta-diseno-guia-Mercadi-yos.md
+Propuesta-funcionalidades-comunitarias.md
+backup-backend-2026-11-30.tar.gz
+backup-db-mercadiyos-2026-11-30.dump
+backup-frontend-2026-11-26.tar.gz
+build-anterior-2026-11-26/
+skills-lock.json

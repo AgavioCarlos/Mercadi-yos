@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ebe6d8"/>
+      <stop offset="100%" stop-color="#d9e3d8"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="320" fill="url(#bg)"/>
+  <circle cx="540" cy="64" r="96" fill="#8d6a25" fill-opacity="0.14"/>
+  <circle cx="96" cy="272" r="110" fill="#8d6a25" fill-opacity="0.10"/>
+  <path d="M0 262 Q160 226 320 256 T640 244 L640 320 L0 320 Z" fill="#1f2924" fill-opacity="0.06"/>
+  <circle cx="320" cy="156" r="102" fill="#fffaf1" stroke="#1f2924" stroke-width="3.5"/>
+  
+      <!-- Caja de herramientas y martillo -->
+      <rect x="256" y="148" width="128" height="64" rx="8" fill="#e86e55" stroke="#1f2924" stroke-width="3.5"/>
+      <path d="M296 148 V134 H344 V148" stroke="#1f2924" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M256 174 H384" stroke="#1f2924" stroke-width="3.5"/>
+      <rect x="310" y="166" width="20" height="16" rx="3" fill="#e7bd59" stroke="#1f2924" stroke-width="3"/>
+      <path d="M282 134 L306 110 M272 114 L296 98 L312 114" stroke="#1f2924" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    
+</svg>
